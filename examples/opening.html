@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<!-- OPENING. The name appears first, then its two halves part and the picture opens between them.
+     Readable at 0.4s, finished at 2.2s. Any click, key or scroll finishes it at once. Plays once per visit.
+     Only transform, opacity and clip-path move. Reduced motion shows the finished screen. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening: the name makes room for the picture</title>
+<script>try{if(sessionStorage.opened)document.documentElement.className='seen';sessionStorage.opened=1}catch{}</script>
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--night:#0d0b20;--paper:#fff3d6;--soft:#b9b3d6;--lamp:#ffc46b;--out:cubic-bezier(.16,1,.3,1);--both:cubic-bezier(.65,.05,0,1)}
+body{background:var(--night);color:var(--paper);font:400 1.125rem/1.55 Georgia,"Times New Roman",serif;overflow-x:clip}
+h1,h2{font-weight:400;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+svg{display:block;width:100%;height:100%}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+.hero{position:relative;height:100svh;min-height:34rem;overflow:hidden}
+.pic{position:absolute;inset:0;animation:open 1.1s .95s var(--both) both}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0b2059,transparent 35%,transparent 55%,#0d0b20d9)}
+h1{position:absolute;inset:0;font-size:clamp(3.5rem,1.5rem + 10vw,11rem);line-height:1;pointer-events:none}
+h1 span{position:absolute;overflow:hidden;padding:.08em .04em .16em}
+h1 i{display:block;font-style:normal;animation:rise .7s var(--out) both}
+.a{left:clamp(1rem,3vw,3rem);top:clamp(4rem,9vh,7rem);animation:fromA 1.1s .95s var(--both) both}
+.b{right:clamp(1rem,3vw,3rem);bottom:clamp(8.5rem,18vh,11rem);animation:fromB 1.1s .95s var(--both) both}
+.b i{animation-delay:.08s}
+.go{position:absolute;left:clamp(1.25rem,3.4vw,3.4rem);bottom:clamp(1.5rem,5vh,3rem);animation:show .4s 1.8s ease-out both}
+.go a{display:inline-block;margin-top:.9rem;padding:.75rem 1.3rem;border-radius:3px;background:var(--lamp);color:var(--night);text-decoration:none}
+@keyframes rise{from{transform:translateY(115%)}}
+@keyframes open{from{clip-path:inset(50% 50% round 4rem)}35%{clip-path:inset(38% 36% round 4rem)}to{clip-path:inset(0 round 0)}}
+@keyframes fromA{from{transform:translateY(calc(50svh - 100% - clamp(4rem,9vh,7rem)))}}
+@keyframes fromB{from{transform:translateY(calc(-50svh + 100% + clamp(8.5rem,18vh,11rem)))}}
+@keyframes show{from{opacity:0}}
+.seen *{animation:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="hero">
+  <div class="pic"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a small lit hut on a ridge under a rising moon"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#0b1330"/><stop offset=".55" stop-color="#3a3f78"/><stop offset=".8" stop-color="#e39a76"/></linearGradient></defs><path fill="url(#s)" d="M0 0h1600v900H0z"/><path d="M493 163h.1M221 377h.1M821 253h.1M327 54h.1M146 18h.1M832 289h.1M602 417h.1M1577 38h.1M464 274h.1M1109 192h.1M576 407h.1M363 62h.1M546 117h.1M62 336h.1M543 417h.1M566 107h.1M347 166h.1M603 329h.1M1508 198h.1M187 318h.1M701 351h.1M804 267h.1M519 99h.1M516 250h.1M583 53h.1M1131 161h.1M24 157h.1M1182 368h.1M648 399h.1M1051 107h.1M857 224h.1M1236 155h.1M892 239h.1M340 127h.1M634 140h.1M98 49h.1M104 244h.1M1292 151h.1M1072 281h.1M1337 249h.1M1445 183h.1M307 352h.1M410 42h.1M855 111h.1M1310 331h.1M913 149h.1M386 190h.1M902 390h.1M1215 172h.1M1309 293h.1M416 173h.1M216 39h.1M1460 125h.1M578 399h.1M1202 323h.1M496 70h.1M688 98h.1M605 243h.1M62 29h.1M741 365h.1M179 154h.1M1515 353h.1M679 17h.1M671 155h.1M668 86h.1M1345 218h.1M1280 356h.1M169 158h.1M1275 106h.1M919 157h.1M289 136h.1M791 314h.1M335 177h.1M1183 12h.1M754 30h.1M941 94h.1M757 409h.1M752 156h.1M1180 57h.1M909 114h.1M878 114h.1M242 38h.1M137 36h.1M1519 94h.1M1229 354h.1M316 318h.1M93 287h.1M1014 306h.1M520 172h.1M82 70h.1" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/><circle cx="900" cy="240" r="84" fill="#fff3d6"/><path fill="#4b3f6b" d="M0 640l210-130 170 90 260-190 230 170 190-110 250 150 290-120v400H0z"/><path fill="#251f45" d="M0 740l320-120 300 90 330-140 330 130 320-70v270H0z"/><path fill="#0d0b20" d="M0 830l420-90 460 40 420-70 300 60v130H0z"/><path fill="#0d0b20" d="M690 690l64-46 64 46v84H690z"/><path fill="#ffc46b" d="M734 706h38v32h-38z"/></svg></div>
+  <h1><span class="a"><i>Night</i></span> <span class="b"><i>Ridge</i></span></h1>
+  <div class="go"><p>One hut, and no street lights for 40 km.</p><a href="#book">Choose a night</a></div>
+</main>
+<script>
+const finish=()=>document.getAnimations().forEach(a=>a.finish());
+['pointerdown','keydown','wheel','touchmove'].forEach(e=>addEventListener(e,finish,{once:true,passive:true}));
+</script>
+</body>
+</html>

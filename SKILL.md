@@ -161,29 +161,26 @@ Decide these once, put them in tokens, and use nothing else.
 
 ## Step 4: Motion with a job
 
+**Building an opening, a headline reveal, a scroll scene or a page change? Read
+[references/animation.md](references/animation.md) first.** It has the timings, the
+limits and four working demos. For anything smaller, this is enough:
+
 - Every movement explains something, answers an action, or is the idea itself.
   If removing it loses nothing, remove it.
-- Small interface changes: 200 to 350ms, easing out.
-- Content that appears on scroll: 100 to 400ms, never above 500ms, and once only.
-  Slower fades get scrolled past. On a phone, prefer none.
-- Only the opening of the hero, or the signature moment, may take longer.
+- One signature moment per page, acting out the headline. "Karachi to Sost in 62
+  hours" is a truck driving north while the sky passes through three nights. One
+  thing moves, along one path, and everything around it stays still.
+- Small interface changes take 200 to 350ms, easing out. Content that appears on
+  scroll takes 100 to 400ms, never above 500ms, once only. On a phone, prefer none.
 - No bounce on a premium brand.
-- One signature moment per page. Everything else stays quiet around it.
-- The signature moment acts out the headline. "Karachi to Sost in 62 hours" is a
-  truck driving north while the sky passes through three nights. One thing moves,
-  along one path, and the text beside it stays still.
-- An opening film needs a skip button, plays once per visit, never blocks a deep
-  link, and gives way if the video stalls.
-- Give every hero film a still picture and a dark colour behind it, so the
-  headline reads before the film arrives. Real text must never wait for a loader.
-- Animate `transform` and `opacity`. Pause what is off screen.
-- Drawing in code (canvas, WebGL) must not freeze the page. Show the text and a
-  still first, draw in small steps or a worker, and lower the detail before the
-  speed. If drawing blocks for more than 200ms, save the result as an image.
+- Real text never waits for a loader or a film. Put a still picture and a dark
+  colour behind every hero film. An opening film can be skipped, plays once per
+  visit and never blocks a deep link.
+- Drawing in code must not freeze the page for more than 200ms. If it does, save
+  the result as an image. Pause what is off screen.
 - Honour `prefers-reduced-motion`. Anything that moves by itself for more than
   five seconds needs a pause button.
-- Leave scrolling alone. If a scene must follow the scroll, keep it short, below
-  the first screen, moving in the direction of the scroll, and free of reading.
+- Leave scrolling alone.
 
 ## Step 5: Design the phone separately
 

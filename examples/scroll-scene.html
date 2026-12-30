@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<!-- SCROLL SCENE. A picture grows with the scroll until it fills the screen, holds, and is then covered by the next section.
+     The next section slides over the pinned picture, so there is never an empty screen between them.
+     No JavaScript. The page scrolls at its own speed. One extra screen of scrolling, then it holds for less than one.
+     Browsers without scroll timelines, and reduced motion, get the finished picture as a normal section. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scroll scene: a picture grows to fill the screen</title>
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--night:#0d0b20;--paper:#fff3d6;--soft:#b9b3d6;--lamp:#ffc46b;--out:cubic-bezier(.16,1,.3,1);--both:cubic-bezier(.65,.05,0,1)}
+body{background:var(--night);color:var(--paper);font:400 1.125rem/1.55 Georgia,"Times New Roman",serif;overflow-x:clip}
+h1,h2{font-weight:400;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+svg{display:block;width:100%;height:100%}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+.intro,.next{padding:clamp(5rem,14vh,9rem) clamp(1.25rem,6vw,7rem)}
+.intro{min-height:70svh;display:grid;align-content:center}
+h1,h2{font-size:clamp(2.25rem,1.4rem + 4vw,5.25rem);max-width:12em}
+p{max-width:34em;margin-top:1.2rem}
+.stage{position:relative;height:100svh;overflow:hidden}
+.stage h2{position:absolute;left:clamp(1.25rem,6vw,7rem);bottom:clamp(2.5rem,9vh,6rem);z-index:1}
+.stage::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0d0b20d9)}
+.frame{position:absolute;inset:0}
+.next{position:relative;z-index:2;min-height:100svh;background:var(--paper);color:var(--night)}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+  .scene{height:280svh;view-timeline:--scene}
+  .stage{position:sticky;top:0}
+  .next{margin-top:-100svh}
+  .frame{animation:grow linear both;animation-timeline:--scene;animation-range:entry 60% contain 32%}
+  .stage h2,.stage::after{animation:show linear both;animation-timeline:--scene;animation-range:contain 24% contain 36%}
+}}
+@keyframes grow{from{clip-path:inset(14% 30% 34% 30% round 10px)}to{clip-path:inset(0 round 0)}}
+@keyframes show{from{opacity:0}}
+</style>
+</head>
+<body>
+<main>
+<section class="intro"><h1>From the road it is only a light</h1><p>Keep scrolling, and walk up to it.</p></section>
+<section class="scene"><div class="stage"><div class="frame"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a small lit hut on a ridge under a rising moon"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#0b1330"/><stop offset=".55" stop-color="#3a3f78"/><stop offset=".8" stop-color="#e39a76"/></linearGradient></defs><path fill="url(#s)" d="M0 0h1600v900H0z"/><path d="M493 163h.1M221 377h.1M821 253h.1M327 54h.1M146 18h.1M832 289h.1M602 417h.1M1577 38h.1M464 274h.1M1109 192h.1M576 407h.1M363 62h.1M546 117h.1M62 336h.1M543 417h.1M566 107h.1M347 166h.1M603 329h.1M1508 198h.1M187 318h.1M701 351h.1M804 267h.1M519 99h.1M516 250h.1M583 53h.1M1131 161h.1M24 157h.1M1182 368h.1M648 399h.1M1051 107h.1M857 224h.1M1236 155h.1M892 239h.1M340 127h.1M634 140h.1M98 49h.1M104 244h.1M1292 151h.1M1072 281h.1M1337 249h.1M1445 183h.1M307 352h.1M410 42h.1M855 111h.1M1310 331h.1M913 149h.1M386 190h.1M902 390h.1M1215 172h.1M1309 293h.1M416 173h.1M216 39h.1M1460 125h.1M578 399h.1M1202 323h.1M496 70h.1M688 98h.1M605 243h.1M62 29h.1M741 365h.1M179 154h.1M1515 353h.1M679 17h.1M671 155h.1M668 86h.1M1345 218h.1M1280 356h.1M169 158h.1M1275 106h.1M919 157h.1M289 136h.1M791 314h.1M335 177h.1M1183 12h.1M754 30h.1M941 94h.1M757 409h.1M752 156h.1M1180 57h.1M909 114h.1M878 114h.1M242 38h.1M137 36h.1M1519 94h.1M1229 354h.1M316 318h.1M93 287h.1M1014 306h.1M520 172h.1M82 70h.1" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/><circle cx="900" cy="240" r="84" fill="#fff3d6"/><path fill="#4b3f6b" d="M0 640l210-130 170 90 260-190 230 170 190-110 250 150 290-120v400H0z"/><path fill="#251f45" d="M0 740l320-120 300 90 330-140 330 130 320-70v270H0z"/><path fill="#0d0b20" d="M0 830l420-90 460 40 420-70 300 60v130H0z"/><path fill="#0d0b20" d="M690 690l64-46 64 46v84H690z"/><path fill="#ffc46b" d="M734 706h38v32h-38z"/></svg></div><h2>Then it is the whole sky</h2></div></section>
+<section class="next"><h2>Two beds, one stove, one telescope</h2><p>This section arrived over the picture. The picture never left an empty screen behind it.</p></section>
+</main>
+</body>
+</html>

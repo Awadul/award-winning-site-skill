@@ -54,6 +54,9 @@ change has not been tested independently. Details are in
 | [SKILL.md](SKILL.md) | The instructions Claude follows |
 | [references/evidence.md](references/evidence.md) | Measurements, findings, limits and sources |
 | [references/industries.md](references/industries.md) | Examples for finance, industry, software, retail and small companies |
+| [references/animation.md](references/animation.md) | Animation branch: jobs, timings, limits. Opened only when a page needs it |
+| [examples/](examples/) | Four small working demos: opening, text reveal, scroll scene, response |
+| [data/animation-measurements.csv](data/animation-measurements.csv) | What was recorded on 24 award sites |
 | [data/awwwards-scores.csv](data/awwwards-scores.csv) | All 71 score sheets |
 | [data/awwwards-tags.csv](data/awwwards-tags.csv) | Technique tags and outcome for 300 entries |
 | [tests/](tests/2026-12-30-scores.csv) | Scores from testing the skill |

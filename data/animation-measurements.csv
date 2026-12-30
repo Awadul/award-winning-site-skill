@@ -1,0 +1,25 @@
+site,jury_animation_mark,seen,smooth_scroll_library,canvases,arrivals_timed,median_arrival_ms,share_of_path_done_at_half_time,most_used_css_curve,main_movement
+adam-perlis,8.6,scrolled,yes,12,20,710,0.94,"cubic-bezier(0.16, 1, 0.3, 1)",words rise with the scroll
+arcs-portfolio,8.4,first screen only,not detected,2,,,,"cubic-bezier(0.16, 1, 0.3, 1)",screen-style line rises
+autopilot,8.6,partly,yes,1,9,536,0.88,"cubic-bezier(0.215, 0.61, 0.355, 1)",steering wheel loader; words rise
+casa-momo,7.4,scrolled,yes,0,18,996,0.92,,name parts while the picture opens
+continuance,8.2,stuck at loading or entry,,,,,,,
+griflan-labs,8.6,stuck at loading or entry,,,,,,,
+igloo-inc,9.6,stuck at loading or entry,,,,,,,
+kiss-branding,8.6,refused access,,,,,,,
+kode,9.33,stuck at loading or entry,,,,,,,
+lando-norris,8.6,scrolled,yes,21,20,373,0.96,"cubic-bezier(0.65, 0.05, 0, 1)",colour blocks cover and uncover text; background shifts dark to light
+loopsii,8.6,scrolled,yes,6,164,512,0.94,"cubic-bezier(0.4, 0, 0.2, 1)",logo shapes build the page; tiles dissolve between sections
+lusion-v3,10.0,stuck at loading or entry,,,,,,,
+mana-yerba-mate,9.2,scrolled,yes,1,13,1498,0.98,,letters pop in; dots grow into the next background
+messenger,9.0,stuck at loading or entry,,,,,,,
+oui-will-2,8.4,scrolled,not detected,1,55,891,0.87,"cubic-bezier(0.771, 0.029, 0.189, 1.007)",small film grows to full width
+pangram-pangram-foundry,8.4,scrolled,not detected,0,,,,"cubic-bezier(0.22, 1, 0.36, 1)",almost still; simple fades
+persepolis-reimagined,9.6,stuck at loading or entry,,,,,,,
+pioneer-corn-revolutionized,10.0,stuck at loading or entry,,,,,,,
+premotio,9.2,scrolled,yes,6,149,702,0.99,"cubic-bezier(0.16, 1, 0.3, 1)",posters gather into a carousel then lie flat as a grid
+quynh-folio,8.2,scrolled,yes,2,31,1595,,"cubic-bezier(0.22, 1, 0.36, 1)",pinned dial beside a stack that fans out
+star-atlas,8.8,site replaced,,,,,,,
+the-content-architecture,9.0,scrolled,yes,28,,,,"cubic-bezier(0.4, 0, 0.2, 1)",dot grows into a wipe; pinned counter follows a receipt
+umami-land,9.0,site gone,,,,,,,
+yogi-suria-one-thread,8.4,scrolled,not detected,1,,,,"cubic-bezier(0.2, 0.7, 0.1, 1)",one glowing thread runs through every scene
