@@ -63,6 +63,12 @@ belong to them. Use at most one opening *or* one scroll scene as the signature.
 - **No loader in front of the content.** Six award sites were still on their loading
   screen after more than 40 seconds on a second try in our test browser. Whatever
   they had built stayed hidden. Show real text and a still first.
+- **Text and a still paint before any WebGL starts.** The first visit has to prepare
+  the drawing code, and that can freeze the whole page. Two of our own test pages
+  stayed blank for up to 5 and 7 seconds, then opened in under half a second the second
+  time, so it is easy to miss. If it freezes for over a second, save the frames as images.
+- Fading the main heading out of a pinned scene is fine. Hiding it with `visibility`
+  or `inert` removes it for screen readers, so fade it with `opacity` alone.
 - Any click, key or scroll finishes an opening. Play it once per visit.
 - Content must be visible if the script fails. Hide words only from script.
 - Reduced motion shows the *finished* state, not a slower version.
@@ -75,7 +81,15 @@ belong to them. Use at most one opening *or* one scroll scene as the signature.
 1. Freeze it at the start, a third, two thirds and the end. Each still should look designed.
 2. Scroll the scene slowly, fast and backwards. Look for an empty or stuck screen.
 3. Repeat at 390px wide, with reduced motion, and with JavaScript off.
-4. Remove the movement. If the page says the same thing, leave it out.
+4. Time the first paint in a **new browser profile**, on an ordinary laptop. Aim for
+   under 2 seconds.
+5. Remove the movement. If the page says the same thing, leave it out.
+
+## Does it help?
+
+Tested 30 December 2026 on eight pages: movement scored higher with this file, clearly
+for freight and barely for the bakery. The bakery's overall score did not rise. Treat it as
+promising, not proven. See [evidence.md](evidence.md).
 
 ## Where this comes from
 

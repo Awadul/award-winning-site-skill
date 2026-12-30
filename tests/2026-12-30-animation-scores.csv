@@ -1,0 +1,9 @@
+page,brief,animation_guide,design,usability,creativity,content,overall,motion,first_visit_paint_ms_run1,first_visit_paint_ms_run2
+P,bakery,no,8.1,8.2,8.2,8.4,8.18,8.0,1185,2199
+R,bakery,yes,8.2,7.7,8.6,8.0,8.11,8.4,5693,7264
+T,bakery,yes,8.4,8.3,8.4,8.4,8.37,8.3,1816,4981
+U,bakery,no,8.5,8.2,8.7,8.2,8.42,8.5,413,
+Q,freight,no,8.1,8.0,8.5,8.2,8.16,8.3,580,
+S,freight,no,8.0,8.3,8.2,8.2,8.15,7.9,1787,
+V,freight,yes,8.4,8.1,8.6,8.3,8.34,8.7,1094,
+W,freight,yes,8.3,8.0,8.5,8.2,8.24,8.7,1581,

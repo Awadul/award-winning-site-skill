@@ -245,6 +245,33 @@ after this test. **They have not been tested with separate helpers.** The limits
 who knew which three pages had no skill. Gaps this small can be chance. The clearest
 finding is what the pages had in common, not the second decimal.
 
+## Does the animation guide help? Test of 30 December 2026
+
+Eight builders worked separately on the bakery and freight briefs, each asked for
+"movement that makes the page memorable". Four had the skill with
+[animation.md](animation.md), four had it without. Labels were shuffled, and the pages
+were scored before the key was opened. All four with the guide opened it and its demos.
+Scores are in [../tests/2026-12-30-animation-scores.csv](../tests/2026-12-30-animation-scores.csv).
+
+| Brief | Overall without | Overall with | Motion without | Motion with |
+|---|---|---|---|---|
+| Bakery | 8.30 | 8.24 | 8.25 | 8.35 |
+| Freight | 8.16 | 8.29 | 8.10 | 8.70 |
+
+- **Result.** The rule set beforehand was: better motion and no lower overall score, in
+  both briefs. Motion passed. The bakery's overall score missed by 0.06, so the test
+  was not passed. Gaps this small could be chance.
+- **What the guide changed.** All four pages with it carry one object through the page,
+  though one bakery page without it does too.
+  Both freight pages turned the truck into a scroll journey past the depots. Without
+  it, both freight journeys stayed in the first screen.
+- **What it missed.** Both bakery pages with the guide draw their loaf in WebGL and stay
+  blank at first: 5.7 to 7.3 seconds for one, 1.8 to 5.0 for the other. The scores were
+  given before this was known and were left alone. The guide now has a rule for it.
+- **Limits.** One judge, who also wrote the guide. Two pages per group. SKILL.md itself
+  uses a Karachi to Sost truck as an example, so every freight page had that hint. The
+  guide's new rules have not been tested.
+
 ## Rules without a site behind them
 
 Loading and response targets are Core Web Vitals. Contrast, the 24px minimum
