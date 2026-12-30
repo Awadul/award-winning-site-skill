@@ -1,101 +1,149 @@
 ---
 name: award-winning-site
-description: Design, build, redesign, critique or audit marketing, portfolio and product websites. Use for Awwwards-inspired art direction, premium or distinctive web design, generic-looking pages, motion design and pre-launch reviews.
+description: Designs, builds, redesigns, critiques and audits marketing, product and portfolio websites to the standard Awwwards juries score, using rules measured on premium brands, 22 Fortune 500 sites and 71 award score sheets. Use when asked for an award-winning, Awwwards-level, premium or luxury site, for web animation or art direction, when a page looks generic, cartoonish, stretched or cluttered, or when a site needs scoring before launch.
 ---
 
-# Award-winning site v3
+# Award-winning site
 
-Borrow polish from established brands and distinctiveness from the subject.
-A jury decides awards. Judge the work by what visitors can recognize and accomplish.
+Big brands teach polish: restraint, photography, clear type, quiet controls. Award
+winners teach distinctiveness: one idea that could belong to nobody else. You need
+both. No skill can promise an award, because a jury decides.
 
-## 0. Choose the assignment
+## 0. Know the job
 
-Infer the audience, primary task, success condition, existing identity, available assets
-and constraints from the request and project. Ask only about consequential gaps.
-Inspect existing routes, components, tokens, dependencies and test commands before editing.
+Work out the visitor, the one goal, the existing identity and the pictures available.
+Ask only about gaps that would change the design. In an existing project, read its
+routes, components, tokens and tests before editing.
 
-| Request | Action and stopping point |
+| Job | What to do, and where to stop |
 |---|---|
-| Critique | Read only. Inspect rendered views first. Return prioritized findings and fixes. Skip implementation. |
-| Audit | Read only. Reproduce relevant failures and report coverage, severity and uncertainty. |
-| Design | Deliver the requested concept or mockup with composition, states and mobile behavior. |
-| Build | Implement the chosen direction in the existing stack and verify the main journey. |
-| Redesign | Capture a baseline first. Map existing behavior, preserve integrations and compare after. |
-| Motion | Scope changes to the requested interaction. Read the motion guide and verify static fallbacks. |
+| Critique | Look at the rendered page first. Rank the findings, each with a fix. Edit nothing. |
+| Audit | Reproduce each failure. Say what was not tested. Edit nothing. |
+| Design | Deliver the concept with its states and phone version. |
+| Build | Steps 1 to 6, in the project's own stack. |
+| Redesign | Capture the page before. Keep what works and every integration. Compare after. |
+| Animation only | Change only that movement. Read [animation](references/animation.md). |
 
-For combined requests follow the explicit scope. A screenshot supports visual observations only.
-Do not infer keyboard behavior, speed or hidden states from it.
+A screenshot shows looks only. Do not judge speed, keyboard use or hidden states from it.
 
-## 1. Set priorities
+**When rules collide:** the user's words come first, then truth and access, then the
+firm rules below, then everything else, which is a starting point you may leave for a
+visible benefit.
 
-**Requirements** — truthful content, working journeys, accessibility, responsive layout,
-performance and the user's explicit constraints. Preserve required terms near decisions.
-Never invent reviews, prices, statistics or awards. Identify placeholders and missing assets.
-Respect licenses, attribution and costs. Ask before spending credits.
+## 1. Find the idea before the layout
 
-**Defaults** — the measurements below are starting points. Adjust them for real copy,
-audience, available space and brand. Explain consequential departures through visible benefits.
+Write five different sentences: **"This is the site where ___."** Be suspicious of the
+first, because three designers given one brief usually write the same one. Look to the
+client's city, craft, language and street before looking at other websites. For a new
+identity, develop them with [creative direction](references/creative-direction.md).
 
-**Creative choices** — composition, medium, contrast, background changes, type personality
-and motion. Give each a job. Resolve conflicts in favor of comprehension and task completion.
-[Evidence](references/evidence.md) distinguishes observations from personal preferences.
-Consult [industry examples](references/industries.md) when unfamiliar with the visitor's task.
+Choose the one that passes all three:
 
-## 2. Establish a direction
+1. It would make no sense with a competitor's logo on it.
+2. A visitor can see or do it within five seconds.
+3. It can return at least twice, for example in the opening, a transition and the ending.
 
-For a new identity or substantial redesign, use [creative direction](references/creative-direction.md).
-Develop five materially different directions internally. Compare their first screens and
-phone adaptations. Choose one and summarize why it serves this visitor. For a fixed identity
-or narrow change, work within the existing direction.
+"Smooth animations", "dark and premium" and "3D" are techniques, not ideas. 53% of
+recent winners are tagged Animation, against 61% of entries that won nothing.
+Keep the frame familiar while the idea is new: menu, price and button go where people
+expect them.
 
-Describe the promise in plain language before arranging components. Write the actual headline,
-action, decision facts and proof. Prefer specific verbs like “Book a test drive”.
-If price, search or tracking is why people arrive, give it immediate prominence.
+Then choose the volume. **Quiet**: a calm ground and one rich object, for products that
+are beautiful on their own. **Loud**: one strong ground colour and big type, for culture,
+consumer goods and subjects with nothing beautiful to show. Loud never means more things.
 
-## 3. Compose with real assets
+## 2. Check the pictures
 
-Read [art direction](references/art-direction.md) for asset selection and
-[composition](references/composition.md) for layout. Inspect images at intended sizes.
-Choose a focal point, reading path and next action for each key view.
-A promotional opening can start with one subject, a short headline, one supporting line
-and a primary action. Around 35 words or eight text elements is a prompt to check clutter,
-never a deletion quota. Preserve decision-critical information.
+Image quality sets the ceiling. Look at every picture at full size before designing
+around it. If a set does not match in light, angle and background, say so early. Commit
+to one visual world, and label drawings as drawings. More in
+[art direction](references/art-direction.md).
 
-Define tokens in the project's existing system. Start with:
+## 3. Firm rules
 
-- [Typography](references/typography.md) — one or two families with specific roles.
-  Try 16–18px body, 56–84px desktop headings and 32–48px phone headings.
-- Colour — derive roles from the subject. Start with a continuous ground. Change it
-  to mark chapters or states when this improves orientation. Test every contrast pair.
-- Controls — size to label plus padding, usually 40–56px tall. Use consistent shapes
-  by role and a clear primary action. Full-width controls can help narrow layouts.
-- Space — try 100–160px between spacious desktop chapters and 64–112px on phones.
-  Tighten related content. Check whether grouping survives without borders or cards.
+These come from measured sites or from corrections by the people this was built for.
+Break one only when the user asks.
 
-## 4. Make it work
+- **First screen: one subject, one headline, one supporting line, one main action.** At
+  most about 35 words and 8 pieces of text, not counting the header. Count them. The
+  exception is one field when that is why people come, such as tracking or search.
+- **Let the picture be the control.** Tapping a loaf chooses it, dragging the truck moves
+  the hour. Forms, price lists and small print start on the second screen.
+- **One ground for the whole page,** header to footer. Leave it once at most, for one
+  dramatic picture, then come back. Get rhythm from scale, crop and position.
+- **Nothing is stretched.** Letters keep their natural width. Buttons are as wide as the
+  label plus padding, 40 to 56px high, on phones too. One corner radius for the site.
+- **One solid button** for the main action. Others are outlined, glass or plain text, two
+  side by side at most.
+- **The phone menu fills the screen and never scrolls.** Four to six links at 24 to 36px,
+  with small contact links. On a short screen use smaller links or two columns.
+- **One signature movement, acting out the headline.** Everything around it stays still.
+- **Truth.** Never invent reviews, prices, figures or awards. Flag every placeholder.
+- **Spending and sending need a yes first:** credits, downloads, publishing.
 
-Use [responsive design](references/responsive.md) and [interaction](references/interaction.md)
-for implementation. Keep the primary journey usable with slow or unavailable rich media.
-For reveals, openings, scene changes or 3D, read [animation](references/animation.md).
-Start static. Keep native scrolling. Provide reduced motion and a pause for prolonged
-automatic movement. Make introductions skippable and bypass them on deep links.
+## 4. Starting points
 
-## 5. Inspect and iterate
+- **Type:** one or two families, two weights. Headline 56 to 84px on desktop, 32 to 48px
+  on a phone, two to eight words. Body 16 to 18px. See
+  [typography](references/typography.md).
+- **Colour:** two to four colours from the subject, plus neutrals. One accent, kept for
+  actions and states.
+- **Space:** 100 to 160px between sections on desktop, 64 to 112px on a phone. Separate
+  with space first, then a hairline, and a box last. See
+  [composition](references/composition.md).
+- **Words:** say what it is, then what you can do. Buttons name the result: "Book a test
+  drive". Say each fact once.
+- **Your visitor's field:** finance, industry, software, retail and small companies differ.
+  Read [industries](references/industries.md).
 
-Follow [evaluation](references/evaluation.md). Review viewport and full-page captures
-at 390, 820, 1440 and 2560px plus a 320px stress check. Inspect open menus and task states.
-Use the [browser audit](scripts/audit.cjs) when available, or equivalent project tools.
+## 5. Make it work
 
-- Where does the eye land? Can the visitor identify the offer and next action?
-- With the logo hidden, what identifies this client? Would a competitor fit unchanged?
-- At thumbnail size, is there a coherent rhythm? At full size, check crops, alignment,
-  line breaks, stretched assets and inconsistent controls.
-- Try removing low-value elements. Restore anything whose absence harms understanding.
+Follow [responsive](references/responsive.md) for phones and
+[interaction](references/interaction.md) for forms, states and focus.
 
-Fix blockers first, then the highest-impact issues within scope. Recheck changed views
-and the primary task. Report the result, evidence, remaining risks and untested conditions.
-Never present an internal rating as a jury prediction.
+**For an opening, headline reveal, scroll scene, page change or 3D, read
+[animation](references/animation.md) first.** For anything smaller:
 
-Study principles and proportions. Avoid copying another site's assets, wording or
-recognizable layout. For permitted reference research, [measure.js](scripts/measure.js)
-summarizes styles in the browser console. Respect access restrictions.
+- Interface changes take 200 to 350ms, easing out. Content appearing on scroll takes 100
+  to 400ms, once. On a phone, prefer none.
+- Text and a still picture paint before any film, loader or 3D starts.
+- Honour `prefers-reduced-motion`. Anything moving by itself for over five seconds needs
+  a pause button. Leave scrolling alone.
+
+## 6. Look, then prove
+
+Take full pages at 390, 820, 1440 and 2560px and look before reading code.
+
+1. Where does the eye land first? Is that the right thing?
+2. What can be removed? Do this twice on the first screen.
+3. Is anything stretched, badly cropped, or nearly but not quite matching?
+4. With the logo hidden, would you know whose site this is?
+5. From across the room, is it striking or merely tidy? If tidy, make the subject bigger
+   or better. Do not add things.
+6. Zoomed out, is it one page or a stack of bands?
+
+Then run `node scripts/audit.cjs PAGE NEW_FOLDER` and follow
+[evaluation](references/evaluation.md). It scores design 40%, usability 30%, creativity
+20% and content 10%. Report what was not tested, such as a real phone or Safari.
+
+## Stop signs
+
+Each came from a real site or a real correction:
+
+- Stretched lettering, or buttons far wider than their label
+- Slow fades holding back text the visitor is trying to read
+- An intro that looks like a cartoon next to real photographs
+- A scroll-progress line under the header
+- A phone menu that scrolls, or whose contact buttons shout louder than its links
+- Carousels of more than five slides, or that advance by themselves on a phone
+- Cookie, location, chat or survey boxes covering the first screen
+- A loader, or a blank page while 3D prepares, that hides the content
+- A form, price list or second toolbar crowding the first screen
+- A background that changes colour at every section
+
+## Where this comes from
+
+Numbers, sources and limits are in [evidence](references/evidence.md). Read it when a rule
+is questioned. Take principles from other sites, never their logos, fonts, photographs,
+wording or recognisable layout. [measure.js](scripts/measure.js) summarises a page's
+styles from the browser console. If a site refuses automated access, choose another.

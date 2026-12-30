@@ -1,5 +1,7 @@
 # Compose before choosing components
 
+Craft advice, not measured on sites. The firm rules in [SKILL.md](../SKILL.md) win.
+
 Draw three rectangles for the subject, message and next action. Give each a different
 visual weight. Trace the expected path between them before adding navigation or decoration.
 
@@ -12,8 +14,8 @@ visual weight. Trace the expected path between them before adding navigation or 
   scanning benefits from it. Avoid separating a value from the control that changes it.
 
 Plan the sequence at thumbnail size. Follow a wide establishing shot with a close detail
-and a decision view. Use a colour shift for a real chapter boundary. Reuse an edge,
-material or type treatment across the change. Remove decorative panels that split a thought.
+and a decision view. Mark a new chapter with scale, crop or space, and keep
+the same ground. Reuse an edge, material or type treatment across the change. Remove decorative panels that split a thought.
 
 Inspect the space between overlapping layers at intermediate widths. If the focal point
 and text collide, change the crop or stack them before shrinking either.

@@ -1,6 +1,6 @@
-# V3 comparative study — proposed, no results yet
+# Comparative study: planned, no results yet
 
-Freeze the three conditions (no skill, pre-v3 baseline, v3) and record their revisions.
+Freeze the three conditions (no skill, the `animation` branch, this version) and record their revisions.
 Use the same model, tools, time budget, asset packet, content and viewport sizes within
 each brief. Start three independent sessions per condition per brief (54 builds).
 Keep failures in the sample. Archive prompts, outputs, screenshots and measurements.
@@ -21,4 +21,4 @@ order. Collect independent judgments before discussion. Use the [rubric](evaluat
 Report wins, ties, losses, task success, failures, reviewer disagreement and variation by
 brief. Keep raw records. Never drop failed builds or claim causality from a single run.
 Review anonymized cross-brief contact sheets separately for repeated composition.
-Do not use the historical test CSVs as v3 observations.
+Do not use the historical test CSVs as results for this version.

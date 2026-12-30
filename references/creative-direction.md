@@ -1,5 +1,7 @@
 # Choose a concept
 
+Craft advice, not measured on sites. The firm rules in [SKILL.md](../SKILL.md) win.
+
 Collect three concrete clues from the client, such as a recurring tool, a local
 phrase or an unusual customer decision. Turn each into a possible visitor action.
 Write “This is the site where …” and finish with something observable.

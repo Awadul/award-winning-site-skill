@@ -27,4 +27,14 @@ respectively. Anchor 5 at adequate with visible friction, 7 at coherent with min
 9 at exceptional with concrete evidence across states. Give reasons and confidence.
 Skip the total if any category lacks evidence. A blocker overrides the weighted score.
 For comparative work use the [blind protocol](../tests/methodology.md).
-Historical jury distributions in [evidence](evidence.md) are context only.
+
+| Level | Overall score |
+|---|---|
+| Honorable Mention | 6.5 or more (official) |
+| Site of the Day | 7.26 to 7.79 across 40 recent winners |
+| Site of the Year | 7.52 to 8.40 across 31, middle score 7.96 |
+
+Judge strictly: 7.4 is already a typical Site of the Day. Design and creativity separate
+the best, by about 0.7 points. Usability is where all 31 lost points against design.
+Developer juries mark accessibility (middle 7.0) and markup (7.2) lowest, so those are
+the easiest points to win back. Your score is a guide, never a prediction.

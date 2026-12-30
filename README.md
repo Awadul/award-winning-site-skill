@@ -1,31 +1,4 @@
-# award-winning-site-skill v3
-
-Choose a mode before starting. Critiques and audits are read-only. Builds and redesigns
-follow the visitor's task through concept selection, implementation and verification.
-V3 separates requirements from aesthetic defaults and adds five-direction exploration,
-composition, asset planning, typography, interaction and responsive guidance.
-
-## Verification
-
-Run `node tests/check.cjs` with Node 20+ for local links and synthetic overflow checks.
-For optional captures use an environment with Playwright and its Chromium installed.
-Set BROWSER_CHANNEL=msedge to use installed Edge. From the repository root run
-
-```sh
-node scripts/audit.cjs examples/response.html captures ".card" ".close"
-```
-
-Use a new output directory each run. Substitute a local page or test URL. Omit both
-selectors for screenshots only. Supply selectors only for a safe, reversible panel
-whose close control becomes visible after Enter and disappears on Escape.
-Six viewport sizes in two motion settings produce PNGs and report.json.
-Overflow, page or console errors, HTTP failures and failed interaction checks return
-a nonzero status. Inspect the images manually. This does not certify accessibility
-or measure field performance. Keep captures outside version control.
-
-The [comparison protocol](tests/methodology.md) and [review sheet](tests/evaluation-rubric.md)
-describe a proposed 54-build study. No v3 outcome has been measured.
-
+# award-winning-site-skill
 
 A Claude Code skill for designing, redesigning and critiquing websites to the
 standard Awwwards juries score.
@@ -67,11 +40,32 @@ from the rest. Usability is where even the best lose points.
 
 ## Does it work?
 
-Not proven. In a small test on 30 December 2026, pages built without the skill scored
-slightly higher than pages built with it (8.09 against 7.88), with overly restrained styling as one possible explanation. Its owner also found that the second version crowded the first
-screen and kept changing the background. Those rules have since been changed, and the
-change has not been tested independently. Details are in
+Not proven. On 30 December 2026, pages built without the skill scored slightly higher
+than pages built with an earlier version (8.09 against 7.88). A second test found that the
+animation guide improved movement, but it did not pass the target set beforehand.
+
+This version keeps the rules that came from real corrections, moves the detail into
+files that open only when needed, and adds separate jobs for building, critique and audit.
+**It has not been tested yet.** A larger [comparison](tests/methodology.md) with a
+[review sheet](tests/evaluation-rubric.md) is planned. Results so far are in
 [references/evidence.md](references/evidence.md).
+
+## Check a page
+
+Needs Node 22 or later and Edge, Chrome or Chromium. Nothing to install.
+
+```
+node scripts/audit.cjs page.html new-folder
+node scripts/audit.cjs page.html new-folder ".open-button" ".close-button"
+```
+
+It saves pictures at six sizes, with and without reduced motion, and a `report.json`
+listing sideways scroll, script errors, failed downloads, slow first paint, hidden main headings and
+movement that ignores reduced motion. The two selectors also test a panel by keyboard:
+Enter opens it, Escape closes it, focus returns. Only use them on something harmless.
+It does not replace looking at the pictures, a real phone, or a full accessibility check.
+
+`node tests/check.cjs` checks the links and the script's own logic.
 
 ## Files
 
@@ -80,12 +74,16 @@ change has not been tested independently. Details are in
 | [SKILL.md](SKILL.md) | The instructions Claude follows |
 | [references/evidence.md](references/evidence.md) | Measurements, findings, limits and sources |
 | [references/industries.md](references/industries.md) | Examples for finance, industry, software, retail and small companies |
+| [creative-direction](references/creative-direction.md), [art-direction](references/art-direction.md), [composition](references/composition.md), [typography](references/typography.md) | Craft advice for the look |
+| [interaction](references/interaction.md), [responsive](references/responsive.md) | Forms, states, focus and phones |
+| [references/evaluation.md](references/evaluation.md) | How to check and score a page |
 | [references/animation.md](references/animation.md) | Animation branch: jobs, timings, limits. Opened only when a page needs it |
 | [examples/](examples/) | Four small working demos: opening, text reveal, scroll scene, response |
 | [data/animation-measurements.csv](data/animation-measurements.csv) | What was recorded on 24 award sites |
 | [data/awwwards-scores.csv](data/awwwards-scores.csv) | All 71 score sheets |
 | [data/awwwards-tags.csv](data/awwwards-tags.csv) | Technique tags and outcome for 300 entries |
 | [tests/](tests/2026-12-30-scores.csv) | Scores from testing the skill |
+| [scripts/audit.cjs](scripts/audit.cjs) | Checks a page in a real browser |
 | [scripts/measure.js](scripts/measure.js) | Paste into a browser console to measure any site |
 
 Not affiliated with Awwwards or any brand named here. The skill teaches

@@ -278,7 +278,9 @@ Loading and response targets are Core Web Vitals. Contrast, the 24px minimum
 target (level AA) and the five-second pause rule (level A) are WCAG 2.2. The 44px
 target is a more comfortable size than WCAG's minimum. Section spacing and the
 stop signs about intros, progress lines and phone menus come from building and
-correcting the AutoDrive site.
+correcting the AutoDrive site. The guides on creative direction, art direction,
+composition, typography, interaction and responsive design are craft advice added on
+31 December 2026. No site was measured for them.
 
 ## Sources
 

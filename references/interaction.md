@@ -1,5 +1,7 @@
 # Map the primary journey
 
+Craft advice, not measured on sites. The firm rules in [SKILL.md](../SKILL.md) win.
+
 Write the starting URL, intended action, visible outcome and return path.
 For a redesign, compare routing, queries, selection, form data and focus before and after.
 Use safe fixtures for submissions. Avoid real purchases or messages during checks.

@@ -1,5 +1,7 @@
 # Direct the assets
 
+Craft advice, not measured on sites. The firm rules in [SKILL.md](../SKILL.md) win.
+
 Inventory each asset by subject, source, usage rights, resolution, focal point and
 available crops. Inspect full-size edges, shadows, reflections, logos and label accuracy.
 Identify missing material before committing to a photographic concept.

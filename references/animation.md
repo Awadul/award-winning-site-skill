@@ -24,7 +24,7 @@ whole screen. This was the clearest habit shared by the best of them.
 | Answer to a hover, press or click | The thing touched moves, and grows into its own detail view | [response.html](../examples/response.html) |
 
 Take the mechanism, never the look: the demos' night-sky subject, colours and layout
-belong to them. Default to one signature scene. Connect additional scenes through a shared subject and a distinct visitor task.
+belong to them. Use at most one opening *or* one scroll scene as the signature.
 
 ## 3. Timing
 
@@ -76,7 +76,9 @@ belong to them. Default to one signature scene. Connect additional scenes throug
   when a wide picture fills a tall screen.
 - After a view opens, move the focus into it. On close, put it back.
 
-## Experiential motion
+## 3D and configurators
+
+Advice, not measured.
 
 Storyboard camera position, subject, light and user control at each stop.
 For a vehicle configurator, lock the camera while changing paint so reflections
