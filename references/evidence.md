@@ -1,6 +1,6 @@
 # Evidence
 
-Observed on 28 December 2026 in a 1440x900 desktop window. Phone views, where
+Observed on 28 and 30 December 2026 in a 1440x900 desktop window. Phone views, where
 noted, were 390x844. Sites change, so measure again before relying on a number.
 "Observed" is what was on the page. "Lesson" is a judgement drawn from it.
 
@@ -29,6 +29,49 @@ Three more were seen only on their first screen:
 | **Airbnb** | Search bar, category icons, then rows of homes. No hero. | When people arrive to find something, the tool is the hero. |
 | **Microsoft** | Large greeting and a question box, under a cookie bar, an offer bar and a sale strip. | Every added strip pushes the real page down. |
 | **Starbucks** | Half photo, half flat colour, with short copy and one small outlined button. | A split band is simple, and it keeps text off the picture. |
+
+### Fifteen more, 30 December 2026
+
+All 15 are on the current Fortune 500 list. What each one shows is in
+[industries.md](industries.md). Main headline sizes, where one could be measured:
+
+| Site | Desktop | Phone | Button height |
+|---|---|---|---|
+| Visa | 58px, weight 600 | 36px | 48px pill |
+| JPMorganChase | 72px, 300 | 40px | 44px pill |
+| Goldman Sachs | 80px, 300 | 36px | 32px, square |
+| BlackRock | 61px, 700 | 45px | not measured |
+| Boeing | 68px, 300 | 36px | 50px pill |
+| GE Aerospace | 84px, 400 | 48px | 40px pill |
+| Lockheed Martin | 70px, 400 | 40px | 55px, square |
+| Caterpillar | 40px, 300 | not measured | 40px, 4px radius |
+| Union Pacific | 82px, 300 | 38px | 50px, 6px radius |
+| IBM quantum page | 67px, 300 | not measured | not measured |
+| Oracle | 40px, 300 | 32px | 44px, 4px radius |
+| Walmart | 32px, 700 | not measured | not measured |
+| Netflix | 56px, 700 | 32px | 48px, 4px radius |
+
+- Middle size: 67px on desktop (13 sites), 37px on a phone (10 sites).
+- Nine of the 13 use weight 400 or lighter.
+- The headline range in the skill leaves out Walmart, Oracle and Caterpillar, where
+  search or product links lead instead of a headline.
+- A task on the first screen: Visa, Caterpillar, Walmart, Netflix, Oracle and Union
+  Pacific.
+- Real numbers set very large: GE's "134,300" at 198px, Union Pacific's "6 Mexico
+  Gateways" at 72px, and IBM's headline.
+- Boxes covering much of a page: BlackRock's terms, Oracle's country and chat boxes
+  on a phone, and the cookie panel of one award winner, Ethiack, on a phone.
+- Banner still empty when captured: American Express, GE Aerospace, Lockheed Martin
+  and Union Pacific. GE's white headline sat on pale grey.
+- Visa, JPMorganChase and Caterpillar stretch some phone buttons to full width. The
+  skill still prefers compact ones, by design choice.
+
+**Limits.** Pages were captured about 10 seconds after opening, by an automated
+browser with several sites open at once, so slow banners may be faster for real
+visitors. Boeing's page did not finish loading. IBM's home page arrived without its
+styling, so only its quantum page counts. American Express and Disney are missing
+from the table because their main headline did not load or is a picture. Salesforce,
+John Deere, Cummins and Honeywell refused or did not load.
 
 Not every brand follows every rule. Porsche's phone hero uses a full-width
 button, for example. The skill picks the quieter option where brands disagree.
@@ -69,11 +112,35 @@ Developer jury medians (29 and 39 sites have these scores):
 Awwwards' own tags on the 31: 19 list 3D, 19 list WebGL or a WebGL library, and
 25 list at least one of those. 17 list Animation, 11 Storytelling, 7 E-Commerce.
 
-**Limits.** This shows what winners have in common, not what made them win. There
-is no group of losing entries to compare against. The two groups come from
+**Limits.** This shows what winners have in common, not what made them win. Awwwards
+publishes jury scores only for winners, so there are no losing scores to compare.
+The two groups come from
 different years, so scoring habits may have shifted. The five Site of the Year
 winners from 2024 and 2025 show the same pattern, though: design 8.05, usability
 7.46, creativity 8.23, content 7.91.
+
+## Winners against entries that won nothing
+
+Awwwards tags every entry with its techniques. Compared on 30 December 2026, using
+the tags in [../data/awwwards-tags.csv](../data/awwwards-tags.csv):
+
+| Tag | Site of the Day (62) | Honorable Mention only (52) | No award (186) |
+|---|---|---|---|
+| 3D or WebGL, any tag | 65% | 56% | 46% |
+| GSAP | 50% | 50% | 33% |
+| Animation | 53% | 73% | 61% |
+| Storytelling | 35% | 27% | 31% |
+| Microinteractions | 21% | 19% | 21% |
+| Typography | 27% | 25% | 33% |
+| Transitions | 13% | 17% | 26% |
+
+**Lesson.** Having animation, storytelling or small effects does not set winners
+apart, because nearly everyone has them. 3D leans towards winners but is no ticket.
+
+**Limits.** Entrants choose their own tags. The no-award group was listed between 13
+and 22 December, so a few may still win later. About 35 tags were compared, and with
+that many, one or two gaps this size can appear by chance. A tag also says nothing
+about how well something was done.
 
 ## Award winners: seen live
 
@@ -87,6 +154,17 @@ winners from 2024 and 2025 show the same pattern, though: design 8.05, usability
 - **Messenger**: a tiny illustrated planet with one small button to start.
 - **Lusion**: a plain one-sentence headline above a single 3D scene, with only a
   menu button and "Scroll to explore" around it.
+- **Twelve more, 30 December 2026.** Casa Momo, Pangram Pangram, Polpharma Biologics,
+  Premotio and Fitosauna are described in [industries.md](industries.md). Loopsii
+  opens on its logo in a drawn box, then builds the page from the same flat shapes.
+  Autopilot turns a steering wheel while loading, then draws an earnings curve
+  through a mountain view. Mana sets its drinks can among illustrations. Vonder pairs
+  a light serif with film of its glasses. Ethiack was seen only on a phone.
+- **Shared by those twelve**: 10 use a canvas and 8 load a smooth-scrolling library.
+  Desktop pages run from about 8,000 to 50,000px, leaving out KPR, which never opened. Casa Momo and Pangram Pangram use no canvas.
+- **Loading**: KPR and La boîte à slides never got past their loaders, even after 20
+  seconds. Autopilot was still loading then too, but opened later. The test browser
+  was busy, so a real visitor may wait less.
 - **Not seen working**: Igloo Inc stayed on its loader for about 13 seconds in the
   test browser, which may be that browser's fault. Opal Tadpole's winning page has
   been replaced. Both are known here only from their Awwwards pages.
@@ -114,6 +192,58 @@ From Awwwards' evaluation page: at least 18 jurors score each site, the 3 scores
 furthest from the average are dropped, and voting lasts 5 days. An Honorable
 Mention needs 6.5. Site of the Day winners go to a developer jury, and a score
 above 7 earns the Developer Award. No fixed Site of the Day score is published.
+
+## Does the skill help? Test of 30 December 2026
+
+Nine separate helpers built one page each: three invented clients (a bakery, a
+freight company, an invoice app), each built with no skill, the first version, and
+the version with this file's 30 December research. No photographs were supplied.
+Scores are in [../tests/2026-12-30-scores.csv](../tests/2026-12-30-scores.csv).
+
+| | Design | Usability | Creativity | Content | Overall |
+|---|---|---|---|---|---|
+| No skill | 8.20 | 7.73 | 8.40 | 8.07 | **8.09** |
+| First version | 7.93 | 7.60 | 8.00 | 7.60 | 7.81 |
+| Second version | 7.77 | 7.93 | 7.97 | 7.97 | 7.88 |
+
+- **The skill lost.** It helped usability slightly and cost design and creativity.
+- **Why:** its colour, weight and size rules came from luxury brands. Most pages that
+  followed them came out pale or dark with one small accent. The pages without it used
+  yellow, orange, green and painted-truck colours, and larger type.
+- **The best page with the skill** was the bakery on a full blue ground, which went
+  against the rule that the accent does not fill sections.
+- **Every helper given the same brief found nearly the same idea.** All three invoice
+  pages used tally marks. The first idea is the common one.
+- **Speed:** two pages froze while drawing, one for over 14 seconds with no skill and
+  one for 4 seconds with the first version.
+
+### What the owner of this skill saw
+
+The owner then compared the same pages and preferred the **first version** on two
+points the scores above had missed: a first screen free of extra text, and one
+background held across the page. The counts agree. They leave out the header, at
+1440 by 900.
+
+| Page | Pieces of text, first screen | Background changes |
+|---|---|---|
+| Bakery, first version | 7 | 2 |
+| Bakery, second version | 23 | 4 |
+| Freight, first version | 8 | 4 |
+| Freight, second version | 19 | 5 |
+
+The likely causes are two rules. "Put the task on the first screen" was added in the
+second version, borrowed from large companies whose visitors arrive to do a known
+job. "Vary the rhythm: dark, light" was in both versions, and only the first bakery
+page resisted it. A first-screen budget and one ground have replaced them.
+The first freight page was praised for its first screen, not for its backgrounds.
+
+The rules on volume, colour, first screen, five ideas and drawing speed were changed
+after this test. **They have not been tested with separate helpers.** The limits of
+8 pieces of text and one ground rest on these four pages and one person's judgement.
+
+**Limits.** One page per case and one judge, the same assistant that wrote the skill,
+who knew which three pages had no skill. Gaps this small can be chance. The clearest
+finding is what the pages had in common, not the second decimal.
 
 ## Rules without a site behind them
 
@@ -149,4 +279,18 @@ correcting the AutoDrive site.
 - https://www.nike.com/
 - https://www.nvidia.com/en-us/
 - https://www.cadillac.com/
+- https://fortune.com/ranking/fortune500/
+- https://www.awwwards.com/websites/nominees/ and
+  https://www.awwwards.com/websites/honorable/
+- https://usa.visa.com/, https://www.jpmorganchase.com/, https://www.goldmansachs.com/,
+  https://www.blackrock.com/corporate and https://www.americanexpress.com/us/
+- https://www.cat.com/en_US.html, https://www.up.com/, https://www.geaerospace.com/,
+  https://www.lockheedmartin.com/ and https://www.boeing.com/
+- https://www.oracle.com/, https://www.ibm.com/quantum, https://www.netflix.com/,
+  https://www.disney.com/ and https://www.walmart.com/
+- https://www.casamomo.at/, https://pangrampangram.com/,
+  https://www.polpharmabiologics.com/, https://premotio.com/, https://fitosauna.com/,
+  https://loopsii.com/, https://launch.joinautopilot.com/, https://en.manayerbamate.com/,
+  https://www.vonder.ai/, https://ethiack.com/, https://kprverse.com/ and
+  https://laboiteaslides.fr/
 - https://www.airbnb.com/, https://www.microsoft.com/en-us and https://www.starbucks.com/

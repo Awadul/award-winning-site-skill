@@ -3,9 +3,9 @@
 A Claude Code skill for designing, redesigning and critiquing websites to the
 standard Awwwards juries score.
 
-It is built on evidence: pages measured on Porsche, BMW, Rolex, Casio and
-Fortune 500 sites, the score sheets of 71 Awwwards winners, and published
-usability research. It cannot promise an award, because a jury decides that.
+It is built on evidence: pages measured on Porsche, BMW, Rolex, Casio and 22
+Fortune 500 sites, the score sheets of 71 Awwwards winners, the techniques of 300
+winning and non-winning entries, and published usability research. It cannot promise an award, because a jury decides that.
 
 ## Install
 
@@ -38,13 +38,25 @@ Type `/award-winning-site`, or ask in your own words:
 Middle scores, read on 28 December 2026. Design and creativity separate the best
 from the rest. Usability is where even the best lose points.
 
+## Does it work?
+
+Not proven. In a small test on 30 December 2026, pages built without the skill scored
+slightly higher than pages built with it (8.09 against 7.88), because its rules made
+everything too quiet. Its owner also found that the second version crowded the first
+screen and kept changing the background. Those rules have since been changed, and the
+change has not been tested independently. Details are in
+[references/evidence.md](references/evidence.md).
+
 ## Files
 
 | File | What it holds |
 |---|---|
 | [SKILL.md](SKILL.md) | The instructions Claude follows |
 | [references/evidence.md](references/evidence.md) | Measurements, findings, limits and sources |
+| [references/industries.md](references/industries.md) | Examples for finance, industry, software, retail and small companies |
 | [data/awwwards-scores.csv](data/awwwards-scores.csv) | All 71 score sheets |
+| [data/awwwards-tags.csv](data/awwwards-tags.csv) | Technique tags and outcome for 300 entries |
+| [tests/](tests/2026-12-30-scores.csv) | Scores from testing the skill |
 | [scripts/measure.js](scripts/measure.js) | Paste into a browser console to measure any site |
 
 Not affiliated with Awwwards or any brand named here. The skill teaches

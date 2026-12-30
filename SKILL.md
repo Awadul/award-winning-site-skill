@@ -1,6 +1,6 @@
 ---
 name: award-winning-site
-description: Designs, redesigns and critiques marketing, product and portfolio websites to the standard Awwwards juries score, using rules measured on Porsche, BMW, Rolex, Casio and Fortune 500 sites, plus the score sheets of 71 Awwwards winners. Use when asked for an award-winning, Awwwards-level, premium or luxury site, when a page looks generic, cartoonish, stretched or cluttered, or when a site needs scoring before launch.
+description: Designs, redesigns and critiques marketing, product and portfolio websites to the standard Awwwards juries score, using rules measured on Porsche, BMW, Rolex, Casio and 22 Fortune 500 sites, plus 71 Awwwards score sheets and a comparison of winners with entries that won nothing. Use when asked for an award-winning, Awwwards-level, premium or luxury site, when a page looks generic, cartoonish, stretched or cluttered, or when a site needs scoring before launch.
 ---
 
 # Award-winning site
@@ -13,8 +13,10 @@ Big brands and award winners are good at different things. You need both.
 Polish alone gives a site that is good and forgettable. No skill can promise an
 award, because a jury decides. This one aims the work at what juries score.
 
-Measurements and sources: [references/evidence.md](references/evidence.md).
-Read it when you need a number, or when a rule here is questioned.
+- Measurements and sources: [references/evidence.md](references/evidence.md). Read
+  it when you need a number, or when a rule here is questioned.
+- Examples for finance, industry, software, retail and small companies:
+  [references/industries.md](references/industries.md). Read it before Step 1.
 
 ## What is scored
 
@@ -39,19 +41,19 @@ What separates the best from the rest:
   design and creativity by about 0.7 points and on content by about 0.65.
 - **Usability is the entry ticket.** The lead there is only 0.25. A usable site
   does not win by being usable, but a careless one gives points away.
-- **Usability is the weak spot.** All 31 scored lower on it than on design. Judges
-  forgive some friction for a great idea. Do not count on that.
+- **Usability is the weak spot.** All 31 scored lower on it than on design.
 
 ## Step 1: Find the idea before the layout
 
-Write one sentence: **"This is the site where ___."** It must come from the
-subject itself. Examples:
+Write five different sentences: **"This is the site where ___."** Each must come
+from the subject itself. Be suspicious of the first: three designers given the same
+brief usually write the same one. Pick the one only this client could use, and look
+to its city, craft, language and street for material before looking at other
+websites. Examples:
 
 - A racing driver's face shows through his own helmet (Lando Norris).
-- A company called Igloo is an igloo you explore (Igloo Inc).
 - A dog-care site you enter by bouncing a ball, led by one huge shaggy dog
   (Don't Board Me).
-- A small planet where you deliver the post (Messenger).
 - A car showroom where you switch the lights on and off (AutoDrive).
 
 Test it:
@@ -60,13 +62,32 @@ Test it:
 2. Can a visitor see or do it within five seconds?
 3. Can it return at least twice, for example in the opening, a transition and the ending?
 
-"Smooth animations", "dark and premium" and "3D" are techniques, not ideas. Most
-winners do use them: 25 of 31 are tagged 3D or WebGL. The other six suggest it is
-not required. Choose 3D only when the idea needs it and the phone can run it.
+Two ways to find one:
+
+- **Make the page the demo.** A font maker sets each poster in its own font.
+- **Carry one shape** from the logo or product through the page (seen on two
+  winners). A medicine company turns two logo dots into cells, then into the frame
+  around a vial.
+
+"Smooth animations", "dark and premium" and "3D" are techniques, not ideas. They
+do not win by themselves: 53% of recent winners are tagged Animation, against 61%
+of entries that won nothing. 3D or WebGL is commoner among winners, 65% against
+46%, but nearly half the others have it too. Choose it only when the idea needs
+it and the phone can run it.
 
 Keep the frame familiar while the idea is new. In studies, people judge a page's
 looks within 50ms and prefer simple pages that resemble what they expect. Be
 original in the subject, and ordinary in where the menu, price and button are.
+
+Then choose the volume, and say it in one line:
+
+- **Quiet**: a calm ground, so the product supplies the flavour. For luxury, finance,
+  medicine, craft, and anything whose product is beautiful on its own.
+- **Loud**: one strong ground colour and big type. For culture, consumer goods,
+  young companies, and subjects with nothing beautiful to show.
+
+Volume is about colour and size, never quantity. A loud page says as little as a
+quiet one. A quiet page needs one rich object on it, or it is only plain.
 
 ## Step 2: Check the pictures
 
@@ -77,8 +98,9 @@ picture, and layout cannot rescue a poor one.
 - A set must match in light, angle, distance and background. If it does not, say
   so plainly and early: replacing it will improve the site more than layout can.
 - Pictures must show what their label says.
-- Commit to one visual world. Illustration can win when it *is* the idea. A
-  cartoonish clip beside real photographs only looks like a mistake.
+- Commit to one visual world: all photographs, or all illustration.
+- No photographs? Let colour, type or one well-drawn object lead, and label
+  drawings as drawings. Do not leave a photo-led layout with the photo missing.
 - Ask before spending the user's credits, and keep required photo credits.
 
 ## Step 3: Fix the rules
@@ -89,10 +111,12 @@ Decide these once, put them in tokens, and use nothing else.
 - One family, or two with clearly different jobs. Two weights are enough.
 - Use the font at its natural width. Never stretch letters, and never animate
   their width. Build hierarchy with size and space.
-- Main headline 64 to 80px on desktop and 36 to 44px on a phone, line height
-  0.95 to 1.15. Body 16 to 18px.
+- Main headline 56 to 84px on desktop and 32 to 48px on a phone, line height
+  0.95 to 1.15. If type is the picture, go up to about 130px and 60px.
+- Quiet pages: regular or light weight. Loud pages: bold is welcome. Body 16 to 18px.
 - Scale with `clamp(rem, rem + vw, rem)`. Plain `vw` makes tablet text too small.
-- Headlines run two to six words. One per screen.
+- Headlines run two to eight words. One per screen.
+- A true, checkable number can be the largest thing on the page. Show its unit.
 
 **Buttons**
 - As wide as the label plus padding. 40 to 56px high.
@@ -102,20 +126,38 @@ Decide these once, put them in tokens, and use nothing else.
 - At most two buttons side by side.
 
 **Colour**
-- Near-black or near-white, one neutral scale and one accent.
-- The accent marks an action or a state. It does not fill sections.
+- Take the palette from the subject, not from this file. Two to four colours with
+  clear jobs, plus neutrals.
+- Keep one accent for actions and states, and never use it as a background.
+- **One ground for the whole page.** Choose the background that makes the product
+  look best and hold it from the header to the footer. Things are laid on it, like
+  bread on one steel table.
+- Leave the ground once at most, for one dramatic picture, then come back. If every
+  section has its own colour, none of them is the page.
+
+**First screen**
+- One subject, one headline, one supporting line, one main action. A visitor should
+  be able to say the goal of the page after a single look.
+- Budget, not counting the header: about 35 words and 8 pieces of text. Past 12
+  pieces it reads as a form. Count them; it always looks emptier to its maker.
+- **Let the picture be the control.** Tapping a loaf chooses it, dragging the truck
+  moves the hour. That gives people something to do without adding text.
+- Price lists, quantities, forms and small print start on the second screen, one
+  click from the main button. The exception is one field when that is why people
+  come, such as a tracking number or a search.
+- Say each fact once. If the picture, a label and a caption all say it, keep the best.
 
 **Space and structure**
 - Each screen makes one point: a picture, a headline, an action.
+- Below the first screen, put facts beside the picture they describe.
 - Separate things with space first, then a hairline, and a box last.
 - 100 to 160px between sections on desktop, 64 to 112px on a phone.
-- Vary the rhythm: full-bleed, contained, dark, light. Avoid a row of three
-  identical icon cards.
+- Vary the rhythm with scale, crop and position, not with background colour. Avoid
+  a row of three identical icon cards.
 - Text never crosses the subject of a photo. Move the crop, not just the text.
 
 **Header**
 - Few links, small type. Transparent over the hero, then solid or frosted.
-- No decorative progress bars or lines.
 
 ## Step 4: Motion with a job
 
@@ -127,14 +169,21 @@ Decide these once, put them in tokens, and use nothing else.
 - Only the opening of the hero, or the signature moment, may take longer.
 - No bounce on a premium brand.
 - One signature moment per page. Everything else stays quiet around it.
+- The signature moment acts out the headline. "Karachi to Sost in 62 hours" is a
+  truck driving north while the sky passes through three nights. One thing moves,
+  along one path, and the text beside it stays still.
 - An opening film needs a skip button, plays once per visit, never blocks a deep
   link, and gives way if the video stalls.
+- Give every hero film a still picture and a dark colour behind it, so the
+  headline reads before the film arrives. Real text must never wait for a loader.
 - Animate `transform` and `opacity`. Pause what is off screen.
+- Drawing in code (canvas, WebGL) must not freeze the page. Show the text and a
+  still first, draw in small steps or a worker, and lower the detail before the
+  speed. If drawing blocks for more than 200ms, save the result as an image.
 - Honour `prefers-reduced-motion`. Anything that moves by itself for more than
   five seconds needs a pause button.
 - Leave scrolling alone. If a scene must follow the scroll, keep it short, below
   the first screen, moving in the direction of the scroll, and free of reading.
-- Carousels: five slides or fewer, and no automatic advance on a phone.
 
 ## Step 5: Design the phone separately
 
@@ -158,10 +207,13 @@ Take full-page screenshots at 390, 820, 1440 and 2560px. Look at them before
 reading the code. For each screen ask:
 
 1. Where does the eye land first? Is that the right thing?
-2. What can be removed? Remove it, then ask again.
+2. What can be removed? Remove it, then ask again. Do this twice on the first screen.
 3. Is anything stretched, squeezed, cropped badly or sitting on the subject?
 4. Do any two things that should match differ slightly?
 5. With the logo hidden, would you know whose site this is?
+6. From across the room, is it striking or merely tidy? If tidy, make the subject
+   bigger or better. Do not add things.
+7. Zoomed out until the text is unreadable, is it one page or a stack of bands?
 
 Score the four criteria out of 10, giving a reason for each. Fix the lowest
 first. Judge strictly: 7.4 is already a typical Site of the Day, so a 9 needs a
@@ -178,6 +230,8 @@ should be reported that way.
 - [ ] Reduced motion, slow video and blocked video all leave a usable page
 - [ ] Headings in order, alt text, page title, description and share image
 - [ ] No console errors, and the production build passes
+- [ ] Drawn or 3D scenes: page answers a click within a second of opening, on a
+      machine without a strong graphics card
 - [ ] Tested on a real phone and in Safari, or reported as untested
 
 Developer juries also score semantics, animation, accessibility, performance,
@@ -194,9 +248,13 @@ Each of these came from a real site or a real correction:
 - An intro that looks like a cartoon next to real photographs
 - A scroll-progress line under the header
 - A phone menu that scrolls, or whose contact buttons shout louder than its links
-- Carousels with more than five slides
-- Location, cookie and survey pop-ups stacked over the first screen
+- Carousels with more than five slides, or that advance by themselves on a phone
+- Location, cookie, chat, terms or survey boxes covering the first screen.
+  Show one small box at a time
 - A loader that shows nothing useful for many seconds
+- White headline text on an empty pale banner while the film loads
+- An order form, price list or second toolbar crowding the first screen
+- A background that changes colour at every section
 
 ## Learn from, never copy
 

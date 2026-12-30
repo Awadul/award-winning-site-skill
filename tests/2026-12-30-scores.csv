@@ -1,0 +1,10 @@
+page,brief,skill_version,design,usability,creativity,content,overall,main_thread_blocked_ms
+E,bakery,new,8.2,8.2,8.2,8.2,8.2,9
+G,bakery,none,8.1,7.0,8.4,7.8,7.8,over 14000
+C,bakery,old,8.0,7.8,8.2,7.8,7.96,0
+B,freight,new,7.7,7.8,8.0,7.8,7.8,1898
+H,freight,none,8.3,8.2,8.5,8.2,8.3,249
+A,freight,old,8.0,7.2,8.0,7.6,7.72,4275
+D,software,new,7.4,7.8,7.7,7.9,7.63,226
+F,software,none,8.2,8.0,8.3,8.2,8.16,290
+J,software,old,7.8,7.8,7.8,7.4,7.76,0
