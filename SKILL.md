@@ -26,7 +26,7 @@ routes, components, tokens and tests before editing.
 
 A screenshot shows looks only. Do not judge speed, keyboard use or hidden states from it.
 
-**When rules collide:** the user's words come first, then truth and access, then the
+**When rules collide:** the user's words come first, then the
 firm rules below, then everything else, which is a starting point you may leave for a
 visible benefit.
 
@@ -78,8 +78,6 @@ Break one only when the user asks.
 - **The phone menu fills the screen and never scrolls.** Four to six links at 24 to 36px,
   with small contact links. On a short screen use smaller links or two columns.
 - **One signature movement, acting out the headline.** Everything around it stays still.
-- **Truth.** Never invent reviews, prices, figures or awards. Flag every placeholder. A
-  number that looks live, such as stock left, must be real.
 - **Spending and sending need a yes first:** credits, downloads, publishing.
 
 ## 4. Starting points

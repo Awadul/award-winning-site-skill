@@ -51,8 +51,6 @@ belong to them. Use at most one opening *or* one scroll scene as the signature.
 - The page scrolls at its own speed. Nine of the 12 load a smooth-scroll library. It
   is common, not proven to help, so leave it out by default.
 - One extra screen of scrolling for the movement, then a short hold.
-- **No empty screen at the end.** Let the next section slide over the pinned one
-  (`margin-top: -100svh` and a higher `z-index`), as the demo does.
 - Start with something already visible, so the visitor sees that scrolling works.
 - Use CSS scroll timelines inside `@supports (animation-timeline: view())`. Other
   browsers get the finished picture as an ordinary section.
@@ -95,7 +93,7 @@ buttons, keyboard and touch. Reduced motion should jump between stable views.
 ## 6. Check before finishing
 
 1. Freeze it at the start, a third, two thirds and the end. Each still should look designed.
-2. Scroll the scene slowly, fast and backwards. Look for an empty or stuck screen.
+2. Scroll the scene slowly, fast and backwards. Look for a point where it gets stuck.
 3. Repeat at 390px wide, with reduced motion, and with JavaScript off.
 4. Time the first paint in a **new browser profile**, on an ordinary laptop. Aim for
    under 2 seconds.

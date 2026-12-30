@@ -291,7 +291,7 @@ visit, and pass the audit. Scores are in
 - **What changed.** Both pages hold one ground, carry the loaf through the page, and show
   their text before the bread is drawn. The blank first visit is gone.
 - **What went wrong.** One page counts down "27 loaves left of sixty" as you scroll. That
-  could be read as live stock, so the truth rule now covers it.
+  could be read as live stock.
 - **Limits.** One judge, who wrote part of the skill and knew which pages were new. Two
   pages, one brief. The freight brief was not repeated, and neither page was tried on a
   real phone or in Safari.
