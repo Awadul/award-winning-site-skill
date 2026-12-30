@@ -46,7 +46,9 @@ animation guide improved movement, but it did not pass the target set beforehand
 
 This version keeps the rules that came from real corrections, moves the detail into
 files that open only when needed, and adds separate jobs for building, critique and audit.
-**It has not been tested yet.** A larger [comparison](tests/methodology.md) with a
+In a small test on 31 December 2026 its two bakery pages scored higher than the four
+earlier ones on average (8.42 against 8.27), judged by one person who knew which were new.
+A larger [comparison](tests/methodology.md) with a
 [review sheet](tests/evaluation-rubric.md) is planned. Results so far are in
 [references/evidence.md](references/evidence.md).
 

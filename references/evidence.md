@@ -272,6 +272,30 @@ Scores are in [../tests/2026-12-30-animation-scores.csv](../tests/2026-12-30-ani
   uses a Karachi to Sost truck as an example, so every freight page had that hint. The
   guide's new rules have not been tested.
 
+## Does the combined skill help? Test of 31 December 2026
+
+Two new builders each made the bakery page with this version. The brief and tools were the
+same as for the four bakery pages above. The target was set before building: match the
+best earlier pair overall, beat the best pair on motion, paint within 2 seconds on a first
+visit, and pass the audit. Scores are in
+[../tests/2026-12-31-combined-scores.csv](../tests/2026-12-31-combined-scores.csv).
+
+| Bakery pair | Overall | Motion | First paint, first visit |
+|---|---|---|---|
+| Without the animation guide | 8.30 | 8.25 | 0.4 to 2.2s |
+| With the animation guide | 8.24 | 8.35 | 1.8 to 7.3s |
+| Combined skill | 8.42 | 8.65 | 0.5 to 2.5s |
+
+- **Result.** Scores and audit passed. First paint passed in every run of one page and in
+  five of six runs of the other, whose slowest was 2.5 seconds.
+- **What changed.** Both pages hold one ground, carry the loaf through the page, and show
+  their text before the bread is drawn. The blank first visit is gone.
+- **What went wrong.** One page counts down "27 loaves left of sixty" as you scroll. That
+  could be read as live stock, so the truth rule now covers it.
+- **Limits.** One judge, who wrote part of the skill and knew which pages were new. Two
+  pages, one brief. The freight brief was not repeated, and neither page was tried on a
+  real phone or in Safari.
+
 ## Rules without a site behind them
 
 Loading and response targets are Core Web Vitals. Contrast, the 24px minimum
