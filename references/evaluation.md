@@ -1,0 +1,30 @@
+# Evaluate a page
+
+Separate observed defects, interpretations and untested claims. For each finding give
+severity, URL or state, viewport, evidence, visitor impact, smallest fix and retest.
+Lead with blocked tasks, inaccessible content or data loss. Then address repeated friction,
+unclear identity and polish in order of reach and impact.
+
+## Verification record
+
+Mark each check passed, failed, untested or inapplicable with evidence.
+
+- Review viewport and full-page captures, intermediate widths, zoom, short menus and overflow.
+- Complete the main task by keyboard and pointer. Check focus, Escape and recovery.
+- Check headings, text alternatives, title, description, share image and contrast over
+  actual images (4.5:1 normal text, 3:1 large). Inspect disabled and active states.
+- Test reduced motion, slow and blocked media, cold start and an ordinary GPU.
+  Check interaction during startup and inspect long tasks. Report browser and device.
+- Run the production build and relevant tests. Review console and network failures.
+- Report field p75 LCP ≤2.5s, INP ≤200ms and CLS ≤0.1 only with visit data.
+  Label lab observations separately. A screenshot cannot establish these metrics.
+
+## Optional internal score
+
+Use design (40%), usability (30%), creativity (20%) and content (10%).
+Assess hierarchy and craft, task success, client-specific originality and credible proof,
+respectively. Anchor 5 at adequate with visible friction, 7 at coherent with minor flaws,
+9 at exceptional with concrete evidence across states. Give reasons and confidence.
+Skip the total if any category lacks evidence. A blocker overrides the weighted score.
+For comparative work use the [blind protocol](../tests/methodology.md).
+Historical jury distributions in [evidence](evidence.md) are context only.

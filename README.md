@@ -1,4 +1,31 @@
-# award-winning-site-skill
+# award-winning-site-skill v3
+
+Choose a mode before starting. Critiques and audits are read-only. Builds and redesigns
+follow the visitor's task through concept selection, implementation and verification.
+V3 separates requirements from aesthetic defaults and adds five-direction exploration,
+composition, asset planning, typography, interaction and responsive guidance.
+
+## Verification
+
+Run `node tests/check.cjs` with Node 20+ for local links and synthetic overflow checks.
+For optional captures use an environment with Playwright and its Chromium installed.
+Set BROWSER_CHANNEL=msedge to use installed Edge. From the repository root run
+
+```sh
+node scripts/audit.cjs examples/response.html captures ".card" ".close"
+```
+
+Use a new output directory each run. Substitute a local page or test URL. Omit both
+selectors for screenshots only. Supply selectors only for a safe, reversible panel
+whose close control becomes visible after Enter and disappears on Escape.
+Six viewport sizes in two motion settings produce PNGs and report.json.
+Overflow, page or console errors, HTTP failures and failed interaction checks return
+a nonzero status. Inspect the images manually. This does not certify accessibility
+or measure field performance. Keep captures outside version control.
+
+The [comparison protocol](tests/methodology.md) and [review sheet](tests/evaluation-rubric.md)
+describe a proposed 54-build study. No v3 outcome has been measured.
+
 
 A Claude Code skill for designing, redesigning and critiquing websites to the
 standard Awwwards juries score.
@@ -41,8 +68,7 @@ from the rest. Usability is where even the best lose points.
 ## Does it work?
 
 Not proven. In a small test on 30 December 2026, pages built without the skill scored
-slightly higher than pages built with it (8.09 against 7.88), because its rules made
-everything too quiet. Its owner also found that the second version crowded the first
+slightly higher than pages built with it (8.09 against 7.88), with overly restrained styling as one possible explanation. Its owner also found that the second version crowded the first
 screen and kept changing the background. Those rules have since been changed, and the
 change has not been tested independently. Details are in
 [references/evidence.md](references/evidence.md).

@@ -24,7 +24,7 @@ whole screen. This was the clearest habit shared by the best of them.
 | Answer to a hover, press or click | The thing touched moves, and grows into its own detail view | [response.html](../examples/response.html) |
 
 Take the mechanism, never the look: the demos' night-sky subject, colours and layout
-belong to them. Use at most one opening *or* one scroll scene as the signature.
+belong to them. Default to one signature scene. Connect additional scenes through a shared subject and a distinct visitor task.
 
 ## 3. Timing
 
@@ -75,6 +75,20 @@ belong to them. Use at most one opening *or* one scroll scene as the signature.
 - Phone: hover effects only inside `@media (hover: hover)`. Check where the crop lands
   when a wide picture fills a tall screen.
 - After a view opens, move the focus into it. On close, put it back.
+
+## Experiential motion
+
+Storyboard camera position, subject, light and user control at each stop.
+For a vehicle configurator, lock the camera while changing paint so reflections
+remain comparable. When moving inside, keep the selected trim and give a direct
+return to the exterior. Avoid simultaneous camera, material and lighting changes
+unless the visitor can still track the selected feature.
+
+Render a poster and semantic controls first. Defer the renderer and decode only
+the next necessary texture. Cap pixel density on constrained devices, pause hidden
+scenes and dispose unused resources. Test a cold load, rapid input and context loss.
+If input stalls, reduce geometry or use matched stills. Offer the same choices with
+buttons, keyboard and touch. Reduced motion should jump between stable views.
 
 ## 6. Check before finishing
 

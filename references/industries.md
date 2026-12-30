@@ -2,10 +2,7 @@
 
 What large companies put on their first screen, and what to borrow. Observed on
 30 December 2026, mostly on US pages. Numbers and limits are in
-[evidence.md](evidence.md). These are starting points, not templates. The first
-screen budget in the main file still applies: a company this large can open with a
-search box or a list because visitors already know it. A small one has to introduce
-itself first.
+[evidence.md](evidence.md). These are starting points, not templates. Use the first-screen budget as a clutter check. Keep search, terms or comparison details visible when they drive the decision.
 
 ## Banks, cards and investing
 
