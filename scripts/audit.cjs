@@ -187,5 +187,5 @@ async function main() {
   const url = fs.existsSync(target) ? pathToFileURL(path.resolve(target)).href : new URL(target).href;
   if (await audit(url,dir,open,close)) process.exitCode = 1;
 }
-module.exports = {audit,inspect,failed};
+module.exports = {audit,inspect,failed,launch};
 if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode = 1; });

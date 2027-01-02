@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moonfall — a continuous scroll study</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#fff1d2; background:#0a132c; font:1.125rem/1.5 Georgia,serif }
+#sky { position:fixed; inset:0; width:100%; height:100%; pointer-events:none }
+main { position:relative }
+section > div { display:grid; justify-items:start }
+#sky:not(.ready) { opacity:.45 }
+section { min-height:100svh; padding:6svh 7vw; display:grid; align-content:center; justify-items:start }
+#touch { min-height:130svh; padding-bottom:36svh }
+#drift { min-height:100dvh }
+small,button { font:500 .72rem/1.4 system-ui; letter-spacing:.18em; text-transform:uppercase }
+small { color:#ffd28a }
+h1,h2 { font-size:clamp(2rem,min(6vw,13svh),7rem); font-weight:400; line-height:1; letter-spacing:-.045em; margin:.23em 0 }
+p { max-width:min(38vw,26ch); margin:0 0 1.15rem; text-wrap:balance }
+a,button { display:inline-grid; align-items:center; min-height:44px; color:inherit; text-underline-offset:.4em }
+button { position:fixed; bottom:1rem; right:5vw; background:#0a132cdd; border:1px solid #fff1d24d; padding:0 1em; cursor:pointer }
+button[hidden] { display:none }
+:focus-visible { outline:2px solid #ffd28a; outline-offset:3px }
+section:focus { outline:none }
+@media (max-aspect-ratio: 1/1) {
+  section { align-content:start; padding-top:7svh }
+  .ready + main section > div { position:fixed; inset:6svh 7vw auto }
+  button { left:5vw; right:auto }
+  h1,h2 { font-size:clamp(2rem,11vw,5rem) }
+  p { max-width:min(86vw,30ch); font-size:1rem }
+}
+@media (max-height:450px) { section { font-size:1rem } p { margin:0 } button { bottom:.4rem } }
+</style>
+</head>
+<body>
+<!-- One illustration stays mounted. Static transforms are the script-free poster. -->
+<svg id="sky" aria-hidden="true" viewBox="0 0 1000 800" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#08122c"/><stop offset=".6" stop-color="#364964"/><stop offset="1" stop-color="#d18266"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".3" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset="1" stop-color="#f8a35d"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#50627a"/><stop offset=".16" stop-color="#253959"/><stop offset=".45" stop-color="#0b1936"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#060f27" stop-opacity=".85"/><stop offset="1" stop-color="#060f27" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffbf71" stop-opacity=".54"/><stop offset="1" stop-color="#ef8850" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stars" width="247" height="173" patternUnits="userSpaceOnUse">
+      <path d="M25 14h.1M92 124h.1M116 22h.1M194 92h.1M201 62h.1M83 51h.1M57 161h.1" stroke="#ffe0bf" stroke-linecap="round"/>
+      <circle cx="158" cy="142" r="1.25" fill="#eadcca"/>
+    </pattern>
+  </defs>
+  <rect id="air" width="100%" height="600" fill="url(#dusk)"/>
+  <rect id="lights" x="-10%" width="120%" height="100%" fill="url(#stars)" opacity=".68"/>
+  <path id="ridge" transform="translate(0 600)" fill="#35405c" d="M-50 0V-70L80-165 148-139 245-201 370-105 390-109 530-51 613-93 706-63 870-164 898-155 1021-220 1300-50V0Z"/>
+  <path id="coast" transform="translate(0 600)" fill="#162844" d="M-50 0V-150L120-64 245-124 401-60 440-61 610-14 799-30 960-90 996-87 1190-182 1550-90V0Z"/>
+  <rect id="water" y="600" width="100%" height="100%" fill="url(#lake)"/>
+  <g id="disc" transform="translate(808 332) scale(103)">
+    <circle r="2.9" fill="url(#halo)"/>
+    <circle id="moon" r="1" fill="url(#gold)"/>
+    <circle r="1.1" fill="none" stroke="#ffdead" stroke-width=".004"/>
+  </g>
+  <g id="reflection" transform="translate(808 600) scale(103)" fill="#ffd89a"></g>
+  <clipPath id="surface"><use href="#water"/></clipPath>
+  <g clip-path="url(#surface)">
+    <ellipse id="ring" rx="0" ry="0" fill="none" stroke="#ffdb9d" stroke-width="1.5"/>
+  </g>
+  <rect width="61%" height="100%" fill="url(#shade)"/>
+</svg>
+<main>
+  <section id="fall" tabindex="-1"><div>
+    <small>01 &nbsp; / &nbsp; The descent</small>
+    <h1>Moonfall</h1>
+    <p>At dusk the moon slips free of the sky.</p>
+    <a href="#touch">Follow the moon ↓</a>
+  </div></section>
+  <section id="touch" tabindex="-1"><div>
+    <small>02 &nbsp; / &nbsp; Contact</small>
+    <h2>First ripple</h2>
+    <p>For a moment, two moons touch.</p>
+    <a href="#drift">Follow the tide ↓</a>
+  </div></section>
+  <section id="drift" tabindex="-1"><div>
+    <small>03 &nbsp; / &nbsp; The crossing</small>
+    <h2>Out to sea</h2>
+    <p>The tide carries the light beyond the ridge.</p>
+    <a id="again" href="#fall">Begin again ↗</a>
+  </div></section>
+</main>
+<button id="pause" hidden>Pause shimmer</button>
+<script>
+const byId = id => document.getElementById(id);
+const sections = [...document.querySelectorAll('section')];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const main = document.querySelector('main'), pause = byId('pause');
+const set = (id, name, value) => byId(id).setAttribute(name, value);
+const move = (id, x, y, sx=1, sy=sx) => set(id,'transform', 'translate('+x+' '+y+') scale('+sx+' '+sy+')');
+const clamp = t => Math.max(0, Math.min(1, t));
+const ease = t => clamp(t)**2 * (3 - 2*clamp(t));
+let stops, w, h, replay, paused=false, elapsed=0, lastTime=0, frame=0, dirty=true;
+
+// The two scroll spans differ. A single tangent in progress per pixel at
+// contact keeps the horizontal camera moving through the chapter boundary.
+function distance(y, [a,b,c]) {
+  const first = y < b;
+  const span = first ? b-a : c-b;
+  if (span <= 0) return first ? 0 : 2;
+  const u = clamp((y - (first ? a : b)) / span);
+  const tangent = 2*span / (c-a);
+  return first ? ease(u) - tangent*u*u*(1-u) : 1 + ease(u) + tangent*u*(1-u)**2;
+}
+
+// 0 → 1 descent, 1 → 2 glide, 2 → 3 return. No time, DOM or previous frame.
+function sample(d, width, height) {
+  const tall = width <= height, back = ease(d-2);
+  const travel = ease(d/2) - back;
+  const down = ease(d) - back;
+  const close = ease(d) - ease(d-1);
+  const water = height * ((tall ? .83 : .77) - .12*travel);
+  const cameraX = t => width * .31 * t;
+  const moonX = t => width * ((tall ? .63 : .76) + .19*t);
+  const pan = cameraX(travel);
+  const x = moonX(travel) - pan;
+  const r = Math.min(width,height) * ((tall ? .15 : .115) + .05*close);
+  const y = water - r - height * (tall ? .15 : .25) * (1-down);
+  // Project the original impact independently of the drifting moon.
+  const impactX = moonX(ease(1/2)) - pan;
+  const wave = d >= 2 ? 0 : clamp(d-1);
+  return {x,y,r,water,pan,impactX,wave};
+}
+
+function paint(d) {
+  const p = sample(d,w,h);
+  set('air','height',p.water);
+  move('lights',-p.pan*.1,0);
+  move('ridge',-p.pan*.45,p.water,w/1000,h/900);
+  move('coast',-p.pan,p.water,w/1000,h/900);
+  set('water','y',p.water);
+  move('disc',p.x,p.y,p.r);
+  move('reflection',p.x,p.water,p.r,(h-p.water)/2);
+  move('ring',p.impactX,p.water);
+  set('ring','rx',p.wave*w*.36);
+  set('ring','ry',p.wave*h*.08);
+  set('ring','opacity',1-p.wave);
+}
+
+// On phones, sliding text up the screen would cross the focal point.
+// Project the active copy into a reserved area. Keep all headings readable to AT.
+function copy(d) {
+  sections.forEach((section,i)=>{
+    const alpha = w>h ? 1 : 1-ease((Math.abs(d-i)-.28)/.22);
+    section.style.opacity=alpha;
+    section.style.pointerEvents=alpha ? '' : 'none';
+    const link=section.querySelector('a');
+    if (!alpha && link===document.activeElement) sections[Math.round(d)].focus({preventScroll:true});
+    link.inert=!alpha;
+  });
+}
+
+// Construct glints once. Only their opacity uses elapsed time.
+for (let i=0; i<42; i++) {
+  const line = document.createElementNS('http://www.w3.org/2000/svg','rect');
+  const half = .08 + (.5+.5*Math.cos(i*13.8))*(1-i/42);
+  line.setAttribute('x',-half+.1*Math.sin(i*9));
+  line.setAttribute('y',.02+i*.047);
+  line.setAttribute('width',half*2);
+  line.setAttribute('height',.016);
+  byId('reflection').append(line);
+}
+
+function request() {
+  if (!frame && !document.hidden) frame=requestAnimationFrame(draw);
+}
+function measure() {
+  const maxY=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+  stops = sections.map(el=>Math.min(el.offsetTop,maxY));
+  w = byId('sky').clientWidth;
+  h = byId('sky').clientHeight;
+  set('sky','viewBox','0 0 '+w+' '+h);
+  dirty=true;
+  request();
+}
+function draw(now) {
+  frame=0;
+  if (replay) {
+    const t=clamp((now-replay.time)/1500);
+    const offset=scrollY;
+    paint(replay.start+(3-replay.start)*ease(t));
+    // Move the real opening copy into view while transparent. Portrait copy
+    // is already fixed. Keep scroll untouched until the whole frame matches.
+    if (t>.5) {
+      sections[0].style.transform=w>h ? 'translateY('+offset+'px)' : '';
+      sections.forEach((section,i)=>section.style.opacity=i===0 ? 1 : 0);
+    }
+    main.style.opacity=1-ease(t*4)+ease((t-.75)*4);
+    if (t===1) finish();
+  } else if (dirty) {
+    const d=distance(scrollY,stops);
+    const pos=reduce.matches ? Math.round(d) : d;
+    paint(pos);
+    copy(pos);
+    dirty=false;
+  }
+  if (!paused && !reduce.matches) {
+    elapsed+=Math.min(50,now-lastTime);
+    set('reflection','opacity',.68+.17*Math.sin(elapsed*.002));
+    request();
+  } else if (replay) request();
+  lastTime=now;
+}
+function finish() {
+  if (!replay) return;
+  replay=null;
+  paint(0);
+  sections[0].style.transform='';
+  scrollTo(0,0);
+  main.style.opacity='';
+  copy(0);
+  history.replaceState(null,'','#fall');
+  byId('fall').focus({preventScroll:true});
+  dirty=true;
+  request();
+}
+byId('again').onclick = event => {
+  if (reduce.matches || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (replay) return;
+  byId('drift').focus({preventScroll:true});
+  for (const link of main.querySelectorAll('a')) link.inert=true;
+  replay={time:performance.now(),start:distance(scrollY,stops)};
+  request();
+};
+pause.onclick = () => {
+  paused=!paused;
+  pause.textContent=paused ? 'Resume shimmer' : 'Pause shimmer';
+  request();
+};
+function preference() {
+  if (reduce.matches) finish();
+  pause.hidden=reduce.matches;
+  measure();
+}
+for (const name of ['wheel','touchstart','keydown']) addEventListener(name,finish,{passive:true});
+addEventListener('scroll',()=>{ dirty=true; request() },{passive:true});
+addEventListener('resize',measure);
+addEventListener('pageshow',measure);
+document.addEventListener('visibilitychange',request);
+new ResizeObserver(measure).observe(main);
+reduce.addEventListener('change',preference);
+preference();
+byId('sky').classList.add('ready');
+</script>
+</body>
+</html>

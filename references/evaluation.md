@@ -15,6 +15,9 @@ Mark each check passed, failed, untested or inapplicable with evidence.
   actual images (4.5:1 normal text, 3:1 large). Inspect disabled and active states.
 - Test reduced motion, slow and blocked media, cold start and an ordinary GPU.
   Check interaction during startup and inspect long tasks. Report browser and device.
+- For a [continuous story](animation.md#4-continuous-cinematic-stories), check
+  every handoff both ways and replay twice. Report contact drift, focus or state
+  resets and measured stalls separately from visual impressions.
 - Run the production build and relevant tests. Review console and network failures.
 - Report field p75 LCP ≤2.5s, INP ≤200ms and CLS ≤0.1 only with visit data.
   Label lab observations separately. A screenshot cannot establish these metrics.

@@ -8,7 +8,8 @@ Check 320px width, short landscape, tablet, wide desktop, zoom and longer transl
 
 - Use a separate art-directed source when a wide crop loses the subject. Stack text if
   the image has no safe copy space. Preserve critical product features.
-- The menu fits without scrolling. On short screens use smaller links or two columns.
+- Fit short menus in one view. For long lists or zoom, allow the links to scroll
+  inside the open menu without moving the underlying story. Keep Close visible.
   Check it at 320×568 and 740×360. Keep close available, account for safe areas and restore focus and page position.
 - Buttons stay as wide as their label plus padding, even at 320px.
 - Prefer 44px targets. Check smaller targets for at least 24px or sufficient separation.

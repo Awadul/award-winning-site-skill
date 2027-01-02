@@ -1,6 +1,6 @@
 ---
 name: award-winning-site
-description: Designs, builds, redesigns, critiques and audits marketing, product and portfolio websites to the standard Awwwards juries score, using rules measured on premium brands, 22 Fortune 500 sites and 71 award score sheets. Use when asked for an award-winning, Awwwards-level, premium or luxury site, for web animation or art direction, when a page looks generic, cartoonish, stretched or cluttered, or when a site needs scoring before launch.
+description: Designs, builds, redesigns, critiques and audits marketing, product and portfolio websites to the standard Awwwards juries score, using rules measured on premium brands, 22 Fortune 500 sites and 71 award score sheets. Use when asked for an award-winning, Awwwards-level, premium or luxury site, for cinematic scrolling, camera continuity, animation performance, web animation or art direction, when a page looks generic, cartoonish, stretched or cluttered, or when a site needs scoring before launch.
 ---
 
 # Award-winning site
@@ -69,15 +69,17 @@ Break one only when the user asks.
   exception is one field when that is why people come, such as tracking or search.
 - **Let the picture be the control.** Tapping a loaf chooses it, dragging the truck moves
   the hour. Forms, price lists and small print start on the second screen.
-- **One ground for the whole page,** header to footer. Leave it once at most, for one
-  dramatic picture, then come back. Get rhythm from scale, crop and position.
+- **Keep one visual world.** For a conventional page use a consistent ground with at
+  most one dramatic departure. In a continuous story, scenery and light can change
+  completely. Carry a subject, sightline or material through each change.
 - **Nothing is stretched.** Letters keep their natural width. Buttons are as wide as the
   label plus padding, 40 to 56px high, on phones too. One corner radius for the site.
 - **One solid button** for the main action. Others are outlined, glass or plain text, two
   side by side at most.
-- **The phone menu fills the screen and never scrolls.** Four to six links at 24 to 36px,
-  with small contact links. On a short screen use smaller links or two columns.
-- **One signature movement, acting out the headline.** Everything around it stays still.
+- **Keep phone navigation reachable.** Fit a short menu on one screen. For many chapters,
+  large text or a short viewport, let the list scroll inside the panel. Keep Close visible.
+- **One signature movement.** A continuous camera journey counts as one movement.
+  Give each shot one focal action. Coordinate supporting motion, light and depth with it.
 - **Spending and sending need a yes first:** credits, downloads, publishing.
 
 ## 4. Starting points
@@ -101,13 +103,17 @@ Follow [responsive](references/responsive.md) for phones and
 [interaction](references/interaction.md) for forms, states and focus.
 
 **For an opening, headline reveal, scroll scene, page change or 3D, read
-[animation](references/animation.md) first.** For anything smaller:
+[animation](references/animation.md) first.** For immersive builds, redesigns and motion reviews, prioritize
+[continuous cinematic stories](references/animation.md#4-continuous-cinematic-stories).
+Use its camera, replay and frame pacing guidance ahead of generic reveal timings.
 
-- Interface changes take 200 to 350ms, easing out. Content appearing on scroll takes 100
-  to 400ms, once. On a phone, prefer none.
+In every mode:
+
+- For small interactions, start with 200 to 350ms, easing out. For isolated reveals,
+  try 100 to 400ms once. Skip them on small screens when they delay reading.
 - Text and a still picture paint before any film, loader or 3D starts.
 - Honour `prefers-reduced-motion`. Anything moving by itself for over five seconds needs
-  a pause button. Leave scrolling alone.
+  a pause button. Preserve native navigation and the visitor's control of scroll speed.
 
 ## 6. Look, then prove
 
@@ -133,12 +139,12 @@ Each came from a real site or a real correction:
 - Slow fades holding back text the visitor is trying to read
 - An intro that looks like a cartoon next to real photographs
 - A scroll-progress line under the header
-- A phone menu that scrolls, or whose contact buttons shout louder than its links
+- A phone menu that hides links or traps the visitor away from Close
 - Carousels of more than five slides, or that advance by themselves on a phone
 - Cookie, location, chat or survey boxes covering the first screen
 - A loader, or a blank page while 3D prepares, that hides the content
 - A form, price list or second toolbar crowding the first screen
-- A background that changes colour at every section
+- Unmotivated changes of ground or a subject that resets at every chapter
 
 ## Where this comes from
 

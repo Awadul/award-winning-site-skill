@@ -67,7 +67,19 @@ movement that ignores reduced motion. The two selectors also test a panel by key
 Enter opens it, Escape closes it, focus returns. Only use them on something harmless.
 It does not replace looking at the pictures, a real phone, or a full accessibility check.
 
-`node tests/check.cjs` checks the links and the script's own logic.
+`node tests/check.cjs` checks local file links and synthetic layout failures.
+
+## Check a continuous camera shot
+
+Open [Moonfall](examples/continuous.html) locally. Scroll down to the water,
+reverse through contact, then use Begin again. The [animation guide](references/animation.md#4-continuous-cinematic-stories)
+explains how to apply the technique to a different subject.
+
+Run `node tests/continuity.cjs` to exercise this example with the same browser
+requirements as the audit. It checks rendered positions, unequal chapter spans,
+direct entry, reverse travel, contact, copy clearance and repeated keyboard replay.
+It also checks reduced motion and script-free navigation. The tests use browser
+emulation. They do not measure displayed frame rates or certify another site.
 
 ## Files
 
@@ -80,12 +92,13 @@ It does not replace looking at the pictures, a real phone, or a full accessibili
 | [interaction](references/interaction.md), [responsive](references/responsive.md) | Forms, states, focus and phones |
 | [references/evaluation.md](references/evaluation.md) | How to check and score a page |
 | [references/animation.md](references/animation.md) | Animation branch: jobs, timings, limits. Opened only when a page needs it |
-| [examples/](examples/) | Four small working demos: opening, text reveal, scroll scene, response |
+| [examples/](examples/) | Five demos covering opening, text, an isolated reveal, a connected story and interaction |
 | [data/animation-measurements.csv](data/animation-measurements.csv) | What was recorded on 24 award sites |
 | [data/awwwards-scores.csv](data/awwwards-scores.csv) | All 71 score sheets |
 | [data/awwwards-tags.csv](data/awwwards-tags.csv) | Technique tags and outcome for 300 entries |
 | [tests/](tests/2026-12-30-scores.csv) | Scores from testing the skill |
 | [scripts/audit.cjs](scripts/audit.cjs) | Checks a page in a real browser |
+| [tests/continuity.cjs](tests/continuity.cjs) | Checks the three-chapter example in a browser |
 | [scripts/measure.js](scripts/measure.js) | Paste into a browser console to measure any site |
 
 Not affiliated with Awwwards or any brand named here. The skill teaches
